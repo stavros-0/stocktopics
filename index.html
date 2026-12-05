@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stock Topics | Company Analytics</title>
-    <link rel="stylesheet" href="./src/styles.css?v=fiserv-2">
+    <link rel="stylesheet" href="./src/styles.css?v=c3ai-12">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script type="module" src="./src/app.js?v=fiserv-2"></script>
+    <script type="module" src="./src/app.js?v=c3ai-10"></script>
     <link rel="icon" type="image/png" href="./src/assets/stock_topics.png">
 </head>
 <body>
@@ -90,6 +90,73 @@
     </main>
 
     <main class="other-view is-hidden" data-app-view="other">
+        <details class="other-company" data-other-company="C3 AI">
+            <summary class="other-company__summary"><span class="other-company__identity"><img src="./src/assets/c3ai-logo-reversed-primary.svg" alt="C3 AI" width="104" height="36"></span><span class="other-company__description">Fiscal quarterly earnings · latest Q2 27</span></summary>
+            <div class="other-company__body">
+                <section class="card coreweave-chart-card">
+                    <h2>Diluted shares, EPS and revenue per share</h2>
+                    <p>Reported weighted-average shares and GAAP EPS; revenue per share is calculated. Starts Q4 21 because Q3 21 reported separate share-class EPS.</p>
+                    <div class="chart-container"><canvas id="c3aiPerShare" aria-label="C3 AI quarterly diluted shares, GAAP earnings per share and revenue per share" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Class A share proceeds</h2>
+                    <p>Latest four fiscal quarters of company cash received from Class A option exercises and employee stock purchases, USD millions.</p>
+                    <div class="chart-container"><canvas id="c3aiClassAProceeds" aria-label="C3 AI quarterly cash proceeds from Class A option exercises and employee stock purchases" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Revenue and net loss</h2>
+                    <p>Standalone fiscal quarters in USD millions.</p>
+                    <div class="chart-container"><canvas id="c3aiRevenueLoss" aria-label="C3 AI quarterly revenue and net loss" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Stock-based compensation</h2>
+                    <p>Standalone quarterly cash-flow adjustment, with its share of revenue.</p>
+                    <div class="chart-container"><canvas id="c3aiStockComp" aria-label="C3 AI quarterly stock-based compensation and percentage of revenue" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Revenue mix</h2>
+                    <p>Subscription and professional services revenue.</p>
+                    <div class="chart-container"><canvas id="c3aiRevenueMix" aria-label="C3 AI quarterly subscription and professional services revenue" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Revenue mix %</h2>
+                    <p>Each revenue source as a share of quarterly revenue.</p>
+                    <div class="chart-container"><canvas id="c3aiRevenueMixPercent" aria-label="C3 AI quarterly revenue mix percentages" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Gross margin %</h2>
+                    <p>Quarterly GAAP gross profit divided by revenue.</p>
+                    <div class="chart-container"><canvas id="c3aiGrossMargin" aria-label="C3 AI quarterly GAAP gross margin percentage" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Operating margin %</h2>
+                    <p>Quarterly GAAP operating income or loss divided by revenue.</p>
+                    <div class="chart-container"><canvas id="c3aiOperatingMargin" aria-label="C3 AI quarterly GAAP operating margin percentage" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Operating costs</h2>
+                    <p>Cost of revenue, sales and marketing, R&amp;D, G&amp;A, and restructuring in USD millions.</p>
+                    <div class="chart-container"><canvas id="c3aiOperatingCosts" aria-label="C3 AI quarterly operating costs by category" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Operating cost mix %</h2>
+                    <p>Cost of revenue, sales and marketing, R&amp;D, G&amp;A, and restructuring.</p>
+                    <div class="chart-container"><canvas id="c3aiCostMix" aria-label="C3 AI quarterly operating cost mix percentages" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Operating cash flow and capital spending</h2>
+                    <p>Standalone cash flows. Free cash flow is operating cash flow less PP&amp;E purchases.</p>
+                    <div class="chart-container"><canvas id="c3aiCashFlow" aria-label="C3 AI quarterly operating cash flow, property purchases, and free cash flow" role="img"></canvas></div>
+                </section>
+                <section class="card coreweave-chart-card">
+                    <h2>Deferred revenue</h2>
+                    <p>Current and non-current contract liabilities at quarter end.</p>
+                    <div class="chart-container"><canvas id="c3aiDeferredRevenue" aria-label="C3 AI quarterly deferred revenue balance" role="img"></canvas></div>
+                </section>
+                <p class="meta-status" data-c3ai-status role="status"></p>
+                <p class="coreweave-source">Sources: <a href="./data/c3ai_statements.json">C3.ai SEC statement dataset</a> and <a href="./data/c3ai_q4_per_share.json">Q4 per-share figures with earnings-release links</a>. Fiscal years end April 30. Q4 income and quarterly cash flow figures are derived from annual or year-to-date statements. Q2 27 uses the December 2, 2026 earnings release while its 10-Q is pending.</p>
+            </div>
+        </details>
         <details class="other-company" data-other-company="CoreWeave">
             <summary class="other-company__summary"><span class="other-company__identity"><img src="./src/assets/coreweave.svg" alt="CoreWeave" width="155" height="36"></span><span class="other-company__description">Quarterly earnings · latest Q3 2026</span></summary>
             <div class="other-company__body">

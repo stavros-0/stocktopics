@@ -254,6 +254,10 @@ body {
     background: var(--card-bg);
 }
 
+.other-view .other-company + .other-company {
+    margin-top: 18px;
+}
+
 .other-company__summary {
     display: flex;
     align-items: center;
@@ -438,6 +442,18 @@ body {
 
 .dashboard-controls__title img.is-hidden {
     display: none;
+}
+
+.dashboard-controls__title .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
 
 .dashboard-controls h1 {

@@ -1,0 +1,41 @@
+{
+  "note": "Reported fiscal Q4 diluted weighted-average common shares and GAAP EPS from C3 AI earnings releases. Shares are in millions. FY2021 and FY2022 combine Class A and Class B weighted-average shares; both classes reported the same Q4 EPS.",
+  "periods": [
+    {
+      "period": "FY2021 Q4",
+      "dilutedSharesMillions": 100.828693,
+      "eps": -0.24,
+      "source": "https://www.sec.gov/Archives/edgar/data/1577526/000162828021011523/ex991-fy2021q4earnings.htm"
+    },
+    {
+      "period": "FY2022 Q4",
+      "dilutedSharesMillions": 105.824,
+      "eps": -0.55,
+      "source": "https://www.sec.gov/Archives/edgar/data/1577526/000162828022015911/ex991-fy22xq4earnings.htm"
+    },
+    {
+      "period": "FY2023 Q4",
+      "dilutedSharesMillions": 112.746,
+      "eps": -0.58,
+      "source": "https://www.sec.gov/Archives/edgar/data/1577526/000162828023020351/ex991-fy23xq4earnings.htm"
+    },
+    {
+      "period": "FY2024 Q4",
+      "dilutedSharesMillions": 122.676,
+      "eps": -0.59,
+      "source": "https://www.sec.gov/Archives/edgar/data/1577526/000162828024025609/ex991-fy24xq4earnings.htm"
+    },
+    {
+      "period": "FY2025 Q4",
+      "dilutedSharesMillions": 133.233,
+      "eps": -0.60,
+      "source": "https://www.sec.gov/Archives/edgar/data/1577526/000162828025028158/ex991-fy25xq4earnings.htm"
+    },
+    {
+      "period": "FY2026 Q4",
+      "dilutedSharesMillions": 146.224,
+      "eps": -0.79,
+      "source": "https://www.sec.gov/Archives/edgar/data/1577526/000157752626000056/ex991-fy26xq4earnings.htm"
+    }
+  ]
+}
