@@ -12,7 +12,7 @@
     {"Month": "5/22", "StockLow": 7.71, "StockHigh": 10.97},
     {"Month": "6/22", "StockLow": 6.81, "StockHigh": 10.01},
     {"Month": "7/22", "StockLow": 7.78, "StockHigh": 9.50},
-    {"Month": "8/22", "StockLow": 8.71, "StockHigh": 11.59},
+    {"Month": "8/22", "StockLow": 8.71, "StockHigh": 11.59}, 
     {"Month": "9/22", "StockLow": 8.99, "StockHigh": 11.62},
     {"Month": "10/22", "StockLow": 9.54, "StockHigh": 12.36},
     {"Month": "11/22", "StockLow": 8.29, "StockHigh": 12.76},

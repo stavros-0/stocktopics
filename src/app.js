@@ -696,31 +696,273 @@ async function loadSafeBulkersHomeCard() {
     }
 }
 
+function renderSafeBulkersCapital(page, capital) {
+    if (!capital) throw new Error('Missing Safe Bulkers capital activity');
+    const money = value => '$' + Math.abs(value).toFixed(1) + 'M';
+    const sum = entries => entries.reduce((total, entry) => total + entry.amount, 0);
+    const totalIn = sum(capital.inflows);
+    const nonDebtInflows = capital.inflows.filter(entry => entry.kind !== 'debt');
+    const debtInflows = capital.inflows.filter(entry => entry.kind === 'debt');
+    const totalOut = sum(capital.outflows);
+    const closingCash = capital.openingCashRestricted + totalIn - totalOut + capital.foreignExchangeEffect;
+    if (Math.abs(closingCash - capital.closingCashRestricted) > 0.0001) throw new Error('Safe Bulkers cash bridge does not reconcile');
+    const sheetNumber = value => value.toFixed(1);
+    const makeSheetRow = (label, amount, detail = '', kind = '') => {
+        const row = document.createElement('tr');
+        if (kind) row.className = 'sb-sheet-row--' + kind;
+        const name = document.createElement('th');
+        name.scope = 'row';
+        name.textContent = label;
+        if (detail) {
+            const note = document.createElement('small');
+            note.textContent = detail;
+            name.append(note);
+        }
+        const amountCell = document.createElement('td');
+        amountCell.textContent = sheetNumber(amount);
+        row.append(name, amountCell);
+        return row;
+    };
+    const makeSectionRow = label => {
+        const row = document.createElement('tr');
+        row.className = 'sb-sheet-row--section';
+        const heading = document.createElement('th');
+        heading.colSpan = 2;
+        heading.textContent = label;
+        row.append(heading);
+        return row;
+    };
+    page.querySelector('[data-sb-capital-in-ledger]').replaceChildren(
+        ...nonDebtInflows.map(entry => makeSheetRow(entry.label, entry.amount, entry.detail)),
+        makeSheetRow('Non-debt cash subtotal', sum(nonDebtInflows), '', 'subtotal'),
+        makeSectionRow('Debt financing'),
+        ...debtInflows.map(entry => makeSheetRow(entry.label, entry.amount, entry.detail)),
+        makeSheetRow('Debt financing subtotal', sum(debtInflows), '', 'subtotal'),
+        makeSheetRow('Total cash in', totalIn, '', 'total')
+    );
+    page.querySelector('[data-sb-capital-out-ledger]').replaceChildren(
+        ...capital.outflows.map(entry => makeSheetRow(entry.label, entry.amount, entry.detail)),
+        makeSheetRow('Total cash out / transferred', totalOut, '', 'total')
+    );
+    const makeBalanceRow = (label, value, kind = '', showSign = false) => {
+        const row = document.createElement('tr');
+        if (kind) row.className = 'sb-sheet-row--' + kind;
+        const name = document.createElement('th');
+        name.scope = 'row';
+        name.textContent = label;
+        const amount = document.createElement('td');
+        amount.textContent = (value < 0 ? '−' : showSign ? '+' : '') + sheetNumber(Math.abs(value));
+        row.append(name, amount);
+        return row;
+    };
+    page.querySelector('[data-sb-capital-balance]').replaceChildren(
+        makeBalanceRow('Opening balance · Jan 1', capital.openingCashRestricted),
+        makeBalanceRow('Cash in', totalIn, '', true),
+        makeBalanceRow('Cash out / transferred', -totalOut, '', true),
+        makeBalanceRow('Foreign exchange effect', capital.foreignExchangeEffect, '', true),
+        makeBalanceRow('Closing balance · Sep 30', capital.closingCashRestricted, 'total')
+    );
+    page.querySelector('[data-sb-capital-liquidity]').replaceChildren(
+        makeBalanceRow('Sep 30, 2026', capital.cashDepositsRestrictedSep30),
+        makeBalanceRow('Nov 20, 2026', capital.cashDepositsRestrictedNov20, 'latest')
+    );
+    const commitments = capital.remainingNewbuildCommitmentsNov20;
+    const commitmentTotal = sum(commitments);
+    page.querySelector('[data-sb-capital-commitment-total]').textContent = money(commitmentTotal);
+    page.querySelector('[data-sb-capital-commitments]').replaceChildren(...commitments.map(entry => {
+        const item = document.createElement('div');
+        item.className = 'sb-capital-commitment';
+        const heading = document.createElement('div');
+        const year = document.createElement('span');
+        year.textContent = entry.year;
+        const value = document.createElement('strong');
+        value.textContent = money(entry.amount);
+        heading.append(year, value);
+        item.append(heading);
+        return item;
+    }));
+}
+
+function renderSafeBulkersNewbuildValues(page, comparison) {
+    if (!comparison?.vesselsThroughSeptember?.length || !comparison.vesselCostTransfersIncludingOtherUpgrades || !comparison.kamsarmaxPromptResaleMarketPrice) {
+        throw new Error('Missing Safe Bulkers newbuild comparison data');
+    }
+    const count = comparison.vesselsThroughSeptember.length;
+    const accountingCeiling = comparison.vesselCostTransfersIncludingOtherUpgrades;
+    const marketIndication = comparison.kamsarmaxPromptResaleMarketPrice * count;
+    const money = amount => '$' + amount.toFixed(1) + 'M';
+    const makeRow = (label, value, detail, kind) => {
+        const row = document.createElement('div');
+        row.className = 'sb-newbuild-values-row sb-newbuild-values-row--' + kind;
+        const heading = document.createElement('div');
+        heading.className = 'sb-capital-row-heading';
+        const title = document.createElement('span');
+        title.textContent = label;
+        const amount = document.createElement('strong');
+        amount.textContent = (kind === 'cost' ? '≤' : '') + money(value);
+        heading.append(title, amount);
+        const caption = document.createElement('small');
+        caption.textContent = detail;
+        row.append(heading, caption);
+        return row;
+    };
+    page.querySelector('[data-sb-newbuild-vessels]').textContent = count + ' Japanese-built Kamsarmaxes delivered by September: ' + comparison.vesselsThroughSeptember.join(', ') + '.';
+    page.querySelector('[data-sb-newbuild-values]').replaceChildren(
+        makeRow('SB reported vessel-cost transfer ceiling', accountingCeiling, 'Includes upgrades to other vessels · at most $' + (Math.ceil(accountingCeiling / count * 10) / 10).toFixed(1) + 'M per newbuild', 'cost'),
+        makeRow('Comparable prompt resale indication', marketIndication, money(comparison.kamsarmaxPromptResaleMarketPrice) + ' per Kamsarmax · ' + comparison.marketPriceDate, 'market')
+    );
+    page.querySelector('[data-sb-newbuild-cost-source]').href = comparison.costSource;
+    page.querySelector('[data-sb-newbuild-market-source]').href = comparison.marketSource;
+}
+
+function renderSafeBulkersDebt(page, debt) {
+    if (debt?.balancesBeforeDeferredCosts?.length !== 3) throw new Error('Missing Safe Bulkers debt balances');
+    const [opening, september, november] = debt.balancesBeforeDeferredCosts;
+    const money = value => '$' + Math.abs(value).toFixed(1) + 'M';
+    const makeBalance = (entry, latest) => {
+        const row = document.createElement('div');
+        row.className = 'sb-debt-balance' + (latest ? ' sb-debt-balance--latest' : '');
+        const label = document.createElement('span');
+        label.textContent = entry.label;
+        const amount = document.createElement('strong');
+        amount.textContent = money(entry.amount);
+        row.append(label, amount);
+        return row;
+    };
+    page.querySelector('[data-sb-debt-balances]').replaceChildren(...debt.balancesBeforeDeferredCosts.map((entry, index) => makeBalance(entry, index === 2)));
+    const flows = [
+        { label: 'Early repayments', amount: debt.nineMonthPrepayments, kind: 'repayment' },
+        { label: 'Scheduled repayments', amount: debt.nineMonthScheduledPayments, kind: 'repayment' },
+        { label: 'New loan drawdowns', amount: debt.nineMonthDrawdowns, kind: 'borrowing' }
+    ];
+    const flowHeading = document.createElement('strong');
+    flowHeading.textContent = 'Jan–Sep 2026 debt activity';
+    page.querySelector('[data-sb-debt-flows]').replaceChildren(flowHeading, ...flows.map(entry => {
+        const row = document.createElement('div');
+        row.className = 'sb-debt-flow sb-debt-flow--' + entry.kind;
+        const label = document.createElement('span');
+        label.textContent = entry.label;
+        const amount = document.createElement('strong');
+        amount.textContent = (entry.kind === 'borrowing' ? '+' : '−') + money(entry.amount);
+        row.append(label, amount);
+        return row;
+    }));
+    const makeChange = (before, after, label, prominent) => {
+        const difference = after.amount - before.amount;
+        const percent = difference / before.amount * 100;
+        const item = document.createElement('div');
+        item.className = 'sb-debt-change' + (prominent ? ' sb-debt-change--prominent' : '') + (difference > 0 ? ' sb-debt-change--up' : '');
+        const value = document.createElement('strong');
+        value.textContent = (percent < 0 ? '−' : '+') + Math.abs(percent).toFixed(1) + '%';
+        const caption = document.createElement('span');
+        caption.textContent = label;
+        const dollars = document.createElement('small');
+        dollars.textContent = (difference < 0 ? '−' : '+') + money(difference);
+        item.append(value, caption, dollars);
+        return item;
+    };
+    page.querySelector('[data-sb-debt-changes]').replaceChildren(
+        makeChange(september, november, 'Sep 30 → Nov 20, 2026', true),
+        makeChange(opening, september, 'Dec 31, 2025 → Sep 30, 2026', false),
+        makeChange(opening, november, 'Dec 31, 2025 → Nov 20, 2026', false)
+    );
+    page.querySelector('[data-sb-debt-source]').href = debt.source;
+}
+
 async function loadSafeBulkersOverview() {
     const page = document.querySelector('[data-app-view="safe-bulkers"]');
     const errorMessage = page.querySelector('[data-sb-error]');
     try {
-        const { fleetPeriods, periods } = await loadJson('./data/safe_bulkers.json');
+        const { fleetPeriods, financialPeriods, periods, vesselSales2026 = [], vesselDeliveries2026 = [], fleetSnapshot2026, capitalActivity2026, newbuildCostComparison2026, debtActivity2026 } = await loadJson('./data/safe_bulkers.json');
         if (selectedCompany !== 'Safe Bulkers' || activeView === 'home' || page.querySelector('[data-sb-tab="overview"]').getAttribute('aria-selected') !== 'true') return;
-        if (!fleetPeriods?.length || !periods?.length) throw new Error('No Safe Bulkers chart data');
+        if (!fleetPeriods?.length || !financialPeriods?.length || !periods?.length) throw new Error('No Safe Bulkers chart data');
         const latest = fleetPeriods.at(-1);
         page.querySelector('[data-sb-source]').href = latest.source;
+        page.querySelectorAll('[data-sb-financial-source]').forEach(link => { link.href = financialPeriods.at(-1).source; });
         errorMessage.classList.add('is-hidden');
+        renderSafeBulkersCapital(page, capitalActivity2026);
+        renderSafeBulkersNewbuildValues(page, newbuildCostComparison2026);
+        renderSafeBulkersDebt(page, debtActivity2026);
 
+        const deliveredSales = vesselSales2026.filter(sale => sale.status === 'delivered');
+        const deliveredSalesByQuarter = new Map();
+        for (const sale of deliveredSales) {
+            const quarterSales = deliveredSalesByQuarter.get(sale.deliveryQuarter) || [];
+            quarterSales.push(sale);
+            deliveredSalesByQuarter.set(sale.deliveryQuarter, quarterSales);
+        }
+        const newbuildsByQuarter = new Map();
+        for (const delivery of vesselDeliveries2026) {
+            const quarterDeliveries = newbuildsByQuarter.get(delivery.deliveryQuarter) || [];
+            quarterDeliveries.push(delivery);
+            newbuildsByQuarter.set(delivery.deliveryQuarter, quarterDeliveries);
+        }
+        let fleetCount = fleetPeriods.find(period => period.quarter === 'Q1 2026')?.vessels;
+        if (fleetCount == null || !fleetSnapshot2026) throw new Error('Missing Safe Bulkers fleet movement baseline');
+        const movementPeriods = ['Q2 2026', 'Q3 2026', 'Q4 2026'].map(quarter => {
+            const additions = newbuildsByQuarter.get(quarter) || [];
+            const sales = deliveredSalesByQuarter.get(quarter) || [];
+            fleetCount += additions.length - sales.length;
+            const reportedCount = quarter === 'Q4 2026'
+                ? fleetSnapshot2026.vessels
+                : fleetPeriods.find(period => period.quarter === quarter)?.vessels;
+            if (fleetCount !== reportedCount) throw new Error('Safe Bulkers fleet movements do not match reported fleet count');
+            return { label: quarter === 'Q4 2026' ? 'Oct 2026' : quarter, additions, sales, agreedSales: [] };
+        });
+        const agreedSales = vesselSales2026.filter(sale => sale.status === 'agreed');
+        if (agreedSales.length) movementPeriods.push({ label: agreedSales[0].deliveryMonth + ' expected', additions: [], sales: [], agreedSales });
+
+        if (document.fonts?.load) await document.fonts.load('12px "IBM Plex Sans"');
         activeRenderChartId = null;
+        createChart(getChartContext('sbMovementsChart'), {
+            type: 'bar',
+            data: {
+                labels: movementPeriods.map(period => period.label),
+                datasets: [
+                    { label: 'Newbuilds added', data: movementPeriods.map(period => period.additions.length), backgroundColor: '#83d6bc', borderRadius: 4, maxBarThickness: 54 },
+                    { label: 'Vessels sold', data: movementPeriods.map(period => -period.sales.length), backgroundColor: '#ef8f62', borderRadius: 4, maxBarThickness: 54 },
+                    { label: 'Sale agreed', data: movementPeriods.map(period => -period.agreedSales.length), backgroundColor: '#a994de', borderRadius: 4, maxBarThickness: 54 }
+                ]
+            },
+            options: withDarkChartDefaults({
+                interaction: { mode: 'nearest', intersect: true },
+                plugins: { legend: { display: true }, tooltip: { callbacks: {
+                    label: context => context.dataset.label + ': ' + Math.abs(context.parsed.y),
+                    afterLabel: context => {
+                        const period = movementPeriods[context.dataIndex];
+                        const events = [period.additions, period.sales, period.agreedSales][context.datasetIndex];
+                        return events.map(event => context.datasetIndex === 0
+                            ? event.vessel + ' · delivered ' + event.deliveryMonth
+                            : event.vessel + ' · ' + event.class + ' · about ' + (Number(event.deliveryMonth.slice(-4)) - event.builtYear) + ' years old · $' + event.grossSalePrice.toFixed(1) + 'M gross');
+                    }
+                } } },
+                scales: {
+                    x: { grid: { display: false } },
+                    y: { min: -2.5, max: 2.5, ticks: { stepSize: 1, callback: value => Number.isInteger(value) ? (value > 0 ? '+' : '') + value : '' }, title: { display: true, text: 'Vessels added (+) / sold (−)' } }
+                }
+            })
+        });
         createChart(getChartContext('sbFleetChart'), {
             type: 'bar',
             data: {
                 labels: fleetPeriods.map(period => period.quarter),
                 datasets: [
-                    { label: 'Total vessels', data: fleetPeriods.map(period => period.vessels), yAxisID: 'yVessels', backgroundColor: '#60a6d8', borderRadius: 4, maxBarThickness: 42 },
-                    { label: 'Vessels, net ($M)', type: 'line', data: fleetPeriods.map(period => period.vesselsNet), yAxisID: 'yValue', borderColor: '#83d6bc', backgroundColor: '#83d6bc', tension: 0.25, pointRadius: 4, borderWidth: 2 },
-                    { label: 'Average fleet age (years)', type: 'line', data: fleetPeriods.map(period => period.averageAge), yAxisID: 'yAge', borderColor: '#f3bb76', backgroundColor: '#f3bb76', tension: 0.25, pointRadius: 4, borderWidth: 2 }
+                    { label: 'Total vessels', data: fleetPeriods.map(period => period.vessels), yAxisID: 'yVessels', backgroundColor: fleetPeriods.map(period => deliveredSalesByQuarter.has(period.quarter) ? '#ef8f62' : '#60a6d8'), borderRadius: 4, maxBarThickness: 42, order: 2 },
+                    { label: 'Vessels, net ($M)', type: 'line', data: fleetPeriods.map(period => period.vesselsNet), yAxisID: 'yValue', borderColor: '#83d6bc', backgroundColor: '#83d6bc', tension: 0.25, pointRadius: 4, borderWidth: 2, order: 1 },
+                    { label: 'Average fleet age (years)', type: 'line', data: fleetPeriods.map(period => period.averageAge), yAxisID: 'yAge', borderColor: '#f3bb76', backgroundColor: '#f3bb76', tension: 0.25, pointRadius: 4, borderWidth: 2, order: 1 }
                 ]
             },
             options: withDarkChartDefaults({
                 interaction: { mode: 'index', intersect: false },
-                plugins: { legend: { display: true } },
+                plugins: { legend: { display: true }, tooltip: { callbacks: {
+                    afterBody: items => {
+                        const quarter = fleetPeriods[items[0].dataIndex].quarter;
+                        return [
+                            ...(newbuildsByQuarter.get(quarter) || []).map(delivery => 'Newbuild: ' + delivery.vessel + ' · delivered ' + delivery.deliveryMonth),
+                            ...(deliveredSalesByQuarter.get(quarter) || []).map(sale => 'Sold: ' + sale.vessel + ' · about ' + (2026 - sale.builtYear) + ' years old · delivered ' + sale.deliveryMonth)
+                        ];
+                    }
+                } } },
                 scales: {
                     y: { display: false },
                     yVessels: { type: 'linear', position: 'left', min: 0, suggestedMax: 50, title: { display: true, text: 'Vessels', color: '#60a6d8' }, ticks: { precision: 0 } },
@@ -764,6 +1006,70 @@ async function loadSafeBulkersOverview() {
                 }
             })
         });
+
+        const vesselValues = new Map(fleetPeriods.map(period => [period.quarter, period.vesselsNet]));
+        if (financialPeriods.some(period => !vesselValues.has(period.quarter))) throw new Error('Missing Safe Bulkers vessel balances');
+        const shortQuarter = period => period.quarter.replace(/20(\d{2})$/, '’$1');
+        const assetParts = [
+            { label: 'Cash, deposits & restricted cash', value: period => period.cashDepositsRestricted, color: '#60a6d8' },
+            { label: 'Vessels, net', value: period => vesselValues.get(period.quarter), color: '#83d6bc' },
+            { label: 'Vessel advances', value: period => period.vesselAdvances, color: '#f3bb76' },
+            { label: 'Other assets', value: period => period.totalAssets - period.cashDepositsRestricted - vesselValues.get(period.quarter) - period.vesselAdvances, color: '#a994de' }
+        ];
+        const fundingParts = [
+            { label: 'Debt', value: period => period.totalDebt, color: '#60a6d8' },
+            { label: 'Other liabilities', value: period => period.totalAssets - period.totalDebt - period.shareholdersEquity, color: '#f3bb76' },
+            { label: 'Shareholders’ equity', value: period => period.shareholdersEquity, color: '#83d6bc' }
+        ];
+        const financialNumber = new Intl.NumberFormat('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 3 });
+        const formatFinancial = value => `${value < 0 ? '−' : ''}$${financialNumber.format(Math.abs(value))}M`;
+        const renderMixPair = (breakdownId, mixId, parts) => {
+            for (const percentage of [false, true]) {
+                createChart(getChartContext(percentage ? mixId : breakdownId), {
+                    type: 'bar',
+                    data: { labels: financialPeriods.map(shortQuarter), datasets: parts.map(part => ({
+                        label: part.label, backgroundColor: part.color, maxBarThickness: 70,
+                        data: financialPeriods.map(period => percentage ? part.value(period) / period.totalAssets * 100 : part.value(period))
+                    })) },
+                    options: withDarkChartDefaults({
+                        interaction: { mode: 'index', intersect: false },
+                        plugins: { legend: { display: true }, tooltip: { callbacks: { label: context => {
+                            const amount = parts[context.datasetIndex].value(financialPeriods[context.dataIndex]);
+                            return `${context.dataset.label}: ${percentage ? `${context.parsed.y.toFixed(1)}% (${formatFinancial(amount)})` : formatFinancial(amount)}`;
+                        } } } },
+                        scales: { x: { stacked: true }, y: { stacked: true, min: 0, max: percentage ? 100 : undefined, title: { display: true, text: percentage ? 'Share of total (%)' : 'USD millions' }, ticks: { callback: value => percentage ? `${value}%` : `$${value}M` } } }
+                    })
+                });
+            }
+        };
+        renderMixPair('sbAssetsBreakdown', 'sbAssetsMix', assetParts);
+        renderMixPair('sbFundingBreakdown', 'sbFundingMix', fundingParts);
+
+        const cashPeriods = financialPeriods.filter(period => period.operatingCashFlow != null);
+        const cashParts = [
+            { label: 'Operating', key: 'operatingCashFlow', color: '#83d6bc' },
+            { label: 'Investing', key: 'investingCashFlow', color: '#60a6d8' },
+            { label: 'Financing', key: 'financingCashFlow', color: '#f3bb76' }
+        ];
+        for (const percentage of [false, true]) {
+            createChart(getChartContext(percentage ? 'sbCashFlowMix' : 'sbCashFlows'), {
+                type: 'bar',
+                data: { labels: cashPeriods.map(shortQuarter), datasets: cashParts.map(part => ({
+                    label: part.label, backgroundColor: part.color, maxBarThickness: 70,
+                    data: cashPeriods.map(period => percentage
+                        ? Math.abs(period[part.key]) / cashParts.reduce((sum, item) => sum + Math.abs(period[item.key]), 0) * 100
+                        : period[part.key])
+                })) },
+                options: withDarkChartDefaults({
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: { legend: { display: true }, tooltip: { callbacks: { label: context => {
+                        const amount = cashPeriods[context.dataIndex][cashParts[context.datasetIndex].key];
+                        return `${context.dataset.label}: ${percentage ? `${context.parsed.y.toFixed(1)}% (${formatFinancial(amount)})` : formatFinancial(amount)}`;
+                    } } } },
+                    scales: { x: { stacked: true }, y: { stacked: true, max: percentage ? 100 : undefined, title: { display: true, text: percentage ? 'Share of absolute flows (%)' : 'USD millions' }, ticks: { callback: value => percentage ? `${value}%` : `$${value}M` } } }
+                })
+            });
+        }
     } catch (error) {
         console.warn('Could not load Safe Bulkers overview', error);
         errorMessage.classList.remove('is-hidden');
@@ -1670,6 +1976,24 @@ function createChart(context, config) {
 
     if (context.canvas.closest('.is-hidden')) {
         return null;
+    }
+
+    if (chartId.startsWith('sb')) {
+        const family = 'IBM Plex Sans';
+        const legendLabels = config.options?.plugins?.legend?.labels;
+        if (legendLabels) legendLabels.font = { ...legendLabels.font, family };
+        const tooltip = config.options?.plugins?.tooltip;
+        if (tooltip !== false) {
+            const tooltipOptions = tooltip || {};
+            tooltipOptions.titleFont = { ...tooltipOptions.titleFont, family };
+            tooltipOptions.bodyFont = { ...tooltipOptions.bodyFont, family };
+            tooltipOptions.footerFont = { ...tooltipOptions.footerFont, family };
+            config.options.plugins.tooltip = tooltipOptions;
+        }
+        for (const scale of Object.values(config.options?.scales || {})) {
+            scale.ticks = { ...scale.ticks, font: { ...scale.ticks?.font, family } };
+            if (scale.title) scale.title.font = { ...scale.title.font, family };
+        }
     }
 
     if (chartInstances[chartId]) {

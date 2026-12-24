@@ -4,9 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stock Topics | Company Analytics</title>
-    <link rel="stylesheet" href="./src/styles.css?v=c3ai-sb-1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles.css?v=sb-bridge-1">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script type="module" src="./src/app.js?v=hood-nov-2"></script>
+    <script type="module" src="./src/app.js?v=sb-bridge-1"></script>
     <link rel="icon" type="image/png" href="./src/assets/stock_topics.png">
 </head>
 <body>
@@ -109,8 +112,13 @@
             <div class="card sb-fleet-card">
                 <h2>Fleet size, book value &amp; age</h2>
                 <p>Quarter-end vessels, net vessel carrying amount on the balance sheet, and average fleet age.</p>
-                <div class="sb-chart-scroll" tabindex="0" aria-label="Fleet history chart, scroll horizontally for all quarters"><div class="chart-container sb-fleet-chart"><canvas id="sbFleetChart" aria-label="Safe Bulkers quarter-end vessel count, net vessel carrying amount in USD millions, and average fleet age in years" role="img"></canvas></div></div>
-                <p class="chart-note">Vessels, net is the balance-sheet carrying amount, not an estimate of market value. <a data-sb-source href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm" target="_blank" rel="noopener noreferrer">Latest filing</a></p>
+                <div class="sb-chart-scroll" tabindex="0" aria-label="Fleet history chart, scroll horizontally for all quarters"><div class="chart-container sb-fleet-chart"><canvas id="sbFleetChart" aria-label="Safe Bulkers quarter-end vessel count with 2026 additions and sales, net vessel carrying amount in USD millions, and average fleet age in years" role="img"></canvas></div></div>
+                <p class="chart-note">Orange vessel-count bars mark quarters with completed sales. Vessels, net is the balance-sheet carrying amount, not an estimate of market value. <a data-sb-source href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm" target="_blank" rel="noopener noreferrer">Latest filing</a></p>
+                <section class="sb-movements" aria-labelledby="sb-movements-title">
+                    <h3 id="sb-movements-title">Vessels added and sold</h3>
+                    <div class="chart-container sb-movements-chart"><canvas id="sbMovementsChart" aria-label="Safe Bulkers newbuild deliveries and completed vessel sales in 2026, plus the agreed Marina sale expected in January 2027" role="img"></canvas></div>
+                    <p class="chart-note">The purple bar is an agreed sale expected in January 2027; it is not included in the completed sales. Hover over bars for vessel names and ages. <a href="https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" target="_blank" rel="noopener noreferrer">Vessel sources</a></p>
+                </section>
                 <p class="chart-note is-hidden" data-sb-error>Safe Bulkers charts could not be loaded.</p>
             </div>
             <div class="card sb-daily-card">
@@ -118,6 +126,104 @@
                 <p>Each quarter compares TCE with vessel operating expense and G&amp;A beside it on the same scale.</p>
                 <div class="sb-chart-scroll" tabindex="0" aria-label="Daily TCE and cost chart, scroll horizontally for all quarters"><div class="chart-container sb-daily-chart"><canvas id="sbDailyResults" aria-label="Safe Bulkers quarterly TCE bars alongside stacked vessel operating expense and general and administrative expense bars, in US dollars per available day" role="img"></canvas></div></div>
                 <p class="chart-note">Expenses are recalculated per available day to match TCE. This comparison excludes depreciation, interest, and other costs. Sources: <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786123000006/f21523sb6k.htm" target="_blank" rel="noopener noreferrer">2022 results</a>, <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786124000007/f21324sb6k.htm" target="_blank" rel="noopener noreferrer">2023 results</a>, <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786125000010/f21925sb6k.htm" target="_blank" rel="noopener noreferrer">2024 results</a>, <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000008/f022326sb6k.htm" target="_blank" rel="noopener noreferrer">2025 results</a>, and <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm" target="_blank" rel="noopener noreferrer">Q3 2026 results</a>.</p>
+            </div>
+            <div class="card sb-financial-card">
+                <h2>Asset breakdown</h2>
+                <p>Quarter-end cash and deposits, vessels, vessel advances, and other assets in USD millions.</p>
+                <div class="sb-chart-scroll"><div class="chart-container sb-financial-chart"><canvas id="sbAssetsBreakdown" aria-label="Safe Bulkers quarterly asset breakdown in USD millions" role="img"></canvas></div></div>
+            </div>
+            <div class="card sb-financial-card">
+                <h2>Asset mix %</h2>
+                <p>Each asset category as a share of total assets at quarter end.</p>
+                <div class="sb-chart-scroll"><div class="chart-container sb-financial-chart"><canvas id="sbAssetsMix" aria-label="Safe Bulkers quarterly asset mix percentages" role="img"></canvas></div></div>
+                <p class="chart-note">Balance-sheet figures come from Safe Bulkers (SB).ods. Cash includes deposits and restricted cash; other assets include vessels held for sale. <a data-sb-financial-source href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm" target="_blank" rel="noopener noreferrer">Latest filing</a> · <a href="./data/safe_bulkers.json">Quarterly data and sources</a></p>
+            </div>
+            <div class="card sb-financial-card">
+                <h2>Funding breakdown</h2>
+                <p>Quarter-end debt, other liabilities, and shareholders’ equity in USD millions.</p>
+                <div class="sb-chart-scroll"><div class="chart-container sb-financial-chart"><canvas id="sbFundingBreakdown" aria-label="Safe Bulkers quarterly debt, other liabilities, and equity in USD millions" role="img"></canvas></div></div>
+            </div>
+            <div class="card sb-financial-card">
+                <h2>Funding mix %</h2>
+                <p>Debt, other liabilities, and equity as shares of total liabilities and equity.</p>
+                <div class="sb-chart-scroll"><div class="chart-container sb-financial-chart"><canvas id="sbFundingMix" aria-label="Safe Bulkers quarterly funding mix percentages" role="img"></canvas></div></div>
+                <p class="chart-note">Debt combines current and long-term portions. Other liabilities are total assets less debt and equity. <a href="./data/safe_bulkers.json">Quarterly sources</a></p>
+            </div>
+            <div class="card sb-financial-card">
+                <h2>Cash flow breakdown</h2>
+                <p>Standalone operating, investing, and financing cash flows. Negative bars show net cash used.</p>
+                <div class="sb-chart-scroll"><div class="chart-container sb-financial-chart"><canvas id="sbCashFlows" aria-label="Safe Bulkers quarterly operating, investing, and financing cash flows in USD millions" role="img"></canvas></div></div>
+            </div>
+            <div class="card sb-financial-card">
+                <h2>Cash flow mix %</h2>
+                <p>Each category’s share of the total absolute cash movement; direction appears in the breakdown chart.</p>
+                <div class="sb-chart-scroll"><div class="chart-container sb-financial-chart"><canvas id="sbCashFlowMix" aria-label="Safe Bulkers quarterly shares of absolute operating, investing, and financing cash flows" role="img"></canvas></div></div>
+                <p class="chart-note">Cash-flow figures come from Safe Bulkers (SB).ods. The 2024 Q1–Q3 entries use SEC filings to fill a blank and convert year-to-date figures into standalone quarters. Q4 2025 is checked against the <a href="https://www.sec.gov/Archives/edgar/data/1434754/000162828026014408/sb-20251231.htm" target="_blank" rel="noopener noreferrer">audited annual report</a>. <a href="./data/safe_bulkers.json">Quarterly data and sources</a></p>
+            </div>
+            <div class="card sb-capital-card">
+                <h2>Capital raised, vessel sales &amp; cash use</h2>
+                <div class="sb-capital-sheets">
+                    <div class="sb-worksheet-scroll" tabindex="0" aria-label="Cash in table">
+                        <table class="sb-worksheet sb-cash-sheet">
+                            <thead><tr><th scope="col">Cash in</th><th scope="col">$M</th></tr></thead>
+                            <tbody data-sb-capital-in-ledger></tbody>
+                        </table>
+                    </div>
+                    <div class="sb-worksheet-scroll" tabindex="0" aria-label="Cash out or transferred table">
+                        <table class="sb-worksheet sb-cash-sheet">
+                            <thead><tr><th scope="col">Cash out / transferred</th><th scope="col">$M</th></tr></thead>
+                            <tbody data-sb-capital-out-ledger></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="sb-cash-summary">
+                    <section aria-labelledby="sb-cash-bridge-title">
+                        <h3 id="sb-cash-bridge-title">Cash balance reconciliation</h3>
+                        <table class="sb-worksheet sb-balance-sheet">
+                            <thead><tr><th scope="col">Jan–Sep 2026</th><th scope="col">$M</th></tr></thead>
+                            <tbody data-sb-capital-balance></tbody>
+                        </table>
+                    </section>
+                    <section aria-labelledby="sb-liquidity-title">
+                        <h3 id="sb-liquidity-title">Cash including time deposits</h3>
+                        <table class="sb-worksheet sb-balance-sheet">
+                            <thead><tr><th scope="col">Balance date</th><th scope="col">$M</th></tr></thead>
+                            <tbody data-sb-capital-liquidity></tbody>
+                        </table>
+                    </section>
+                </div>
+                <section class="sb-debt" aria-labelledby="sb-debt-title">
+                    <h3 id="sb-debt-title">Debt balance and repayments</h3>
+                    <p>Consolidated debt before deferred financing costs, in USD millions.</p>
+                    <div class="sb-debt-columns">
+                        <div class="sb-debt-panel">
+                            <h4>Debt balance</h4>
+                            <div data-sb-debt-balances></div>
+                            <div class="sb-debt-flows" data-sb-debt-flows></div>
+                        </div>
+                        <div class="sb-debt-panel sb-debt-panel--change">
+                            <h4>Percent change in debt</h4>
+                            <div data-sb-debt-changes></div>
+                        </div>
+                    </div>
+                    <p class="chart-note">Jan–Sep repayments and borrowings are shown separately. The filing reports the Oct–Nov debt balance decrease but does not break down its causes; repayments cannot be tied to a specific cash source. <a data-sb-debt-source target="_blank" rel="noopener noreferrer">Safe Bulkers filing</a>.</p>
+                </section>
+                <div class="sb-capital-future">
+                    <h3>Remaining newbuild payments <span data-sb-capital-commitment-total></span></h3>
+                    <p>As of November 20, 2026; excludes one Capesize newbuild financed through a lease.</p>
+                    <div class="sb-capital-commitments" data-sb-capital-commitments></div>
+                </div>
+                <section class="sb-newbuild-values" aria-labelledby="sb-newbuild-values-title">
+                    <h3 id="sb-newbuild-values-title">Newbuild cost vs market value</h3>
+                    <p data-sb-newbuild-vessels></p>
+                    <div class="sb-newbuild-values-rows" data-sb-newbuild-values></div>
+                    <p class="chart-note">The filing does not disclose each ship’s purchase price. Its vessel-cost transfer also includes upgrades to other ships, so the amount per newbuild shown above is a ceiling, not an actual price. The market figure is a broker’s December 2026 indication for a prompt Kamsarmax resale, not an appraisal of these vessels. Kypros Island’s cost is undisclosed, and its methanol dual-fuel design lacks a like-for-like benchmark here. The $219.8M still due on seven ordered Kamsarmaxes above is unpaid commitments, not their total purchase cost. Sources: <a data-sb-newbuild-cost-source target="_blank" rel="noopener noreferrer">Safe Bulkers filing</a>; <a data-sb-newbuild-market-source target="_blank" rel="noopener noreferrer">Xclusiv Shipbrokers</a>.</p>
+                </section>
+                <div class="sb-capital-intent">
+                    <h3>Stated uses of the Athens offering</h3>
+                    <div class="sb-capital-intent-list"><span>Liquidity</span><span>Current newbuild program</span><span>Possible future vessel orders or purchases</span><span>General corporate purposes</span></div>
+                </div>
+                <p class="chart-note">The September offering’s proceeds were pooled with other company cash; filings do not allocate its dollars to individual payments. Bank time deposits remain an asset. Sources: <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000045/f090926sb6k.htm" target="_blank" rel="noopener noreferrer">Athens placement</a>, <a href="https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" target="_blank" rel="noopener noreferrer">cash flows and commitments</a>, <a href="https://www.sec.gov/Archives/edgar/data/1434754/000131786126000044/f090826sb6k.htm" target="_blank" rel="noopener noreferrer">intended uses</a>.</p>
             </div>
         </section>
         <section class="sb-panel is-hidden" data-sb-panel="nav"></section>

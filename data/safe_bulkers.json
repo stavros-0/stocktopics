@@ -1,6 +1,72 @@
 {
   "units": "USD millions",
+  "financialWorkbook": "Safe Bulkers (SB).ods",
   "nineMonths2026": { "availableDays": 12144, "vesselOpex": 71.883, "gna": 21.655 },
+  "fleetSnapshot2026": { "date": "October 30, 2026", "vessels": 46, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm" },
+  "vesselSales2026": [
+    { "vessel": "Michalis H", "class": "Capesize", "builtYear": 2012, "grossSalePrice": 35.2, "status": "delivered", "deliveryMonth": "April 2026", "deliveryQuarter": "Q2 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" },
+    { "vessel": "Pedhoulas Commander", "class": "Kamsarmax", "builtYear": 2008, "grossSalePrice": 14.7, "status": "delivered", "deliveryMonth": "August 2026", "deliveryQuarter": "Q3 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" },
+    { "vessel": "Xenia", "class": "Post-Panamax", "builtYear": 2006, "grossSalePrice": 12.8, "status": "delivered", "deliveryMonth": "September 2026", "deliveryQuarter": "Q3 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" },
+    { "vessel": "Marina", "class": "Post-Panamax", "builtYear": 2006, "grossSalePrice": 14.9, "status": "agreed", "deliveryMonth": "January 2027", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000061/f120326sb6k.htm" }
+  ],
+  "vesselDeliveries2026": [
+    { "vessel": "Katerina", "deliveryMonth": "April 2026", "deliveryQuarter": "Q2 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" },
+    { "vessel": "Maritsa", "deliveryMonth": "June 2026", "deliveryQuarter": "Q2 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" },
+    { "vessel": "Pedhoulas Cherry", "deliveryMonth": "September 2026", "deliveryQuarter": "Q3 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" },
+    { "vessel": "Kypros Island", "deliveryMonth": "October 2026", "deliveryQuarter": "Q4 2026", "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm" }
+  ],
+  "newbuildCostComparison2026": {
+    "vesselsThroughSeptember": ["Katerina", "Maritsa", "Pedhoulas Cherry"],
+    "vesselCostTransfersIncludingOtherUpgrades": 122.491,
+    "costSource": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm",
+    "kamsarmaxPromptResaleMarketPrice": 47.0,
+    "marketPriceDate": "December 7, 2026",
+    "marketSource": "https://www.hellenicshippingnews.com/wp-content/uploads/2026/12/xclusiv-2026_12_07.pdf#page=5"
+  },
+  "debtActivity2026": {
+    "balancesBeforeDeferredCosts": [
+      { "label": "Dec 31, 2025", "amount": 548.6 },
+      { "label": "Sep 30, 2026", "amount": 567.0 },
+      { "label": "Nov 20, 2026", "amount": 523.8 }
+    ],
+    "nineMonthPrepayments": 41.2,
+    "nineMonthScheduledPayments": 16.4,
+    "nineMonthDrawdowns": 80.0,
+    "source": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm"
+  },
+  "capitalActivity2026": {
+    "period": "January–September 2026",
+    "currency": "USD millions",
+    "athensOfferingEuroGross": 80.4,
+    "athensOfferingShares": 12000000,
+    "openingCashRestricted": 151.254,
+    "inflows": [
+      { "label": "Athens share placement", "amount": 93.196, "kind": "offering" },
+      { "label": "Asset sale proceeds", "amount": 60.841, "kind": "sales" },
+      { "label": "Operating cash flow", "amount": 136.196, "kind": "operations" },
+      { "label": "Bank loan drawdowns", "amount": 80.000, "kind": "debt" }
+    ],
+    "outflows": [
+      { "label": "Vessel advances", "amount": 124.320, "kind": "vessels" },
+      { "label": "Moved into bank time deposits", "amount": 103.036, "kind": "deposits" },
+      { "label": "Debt principal repaid", "amount": 57.633, "kind": "debt" },
+      { "label": "Dividends", "amount": 24.859, "kind": "dividends" },
+      { "label": "Other cash outflows", "amount": 5.615, "kind": "other"}
+    ],
+    "foreignExchangeEffect": -0.081,
+    "closingCashRestricted": 205.943,
+    "cashDepositsRestrictedSep30": 318.886,
+    "cashDepositsRestrictedNov20": 270.1,
+    "remainingNewbuildCommitmentsNov20": [
+      { "year": "2026 remaining", "amount": 4.0 },
+      { "year": "2027", "amount": 81.5 },
+      { "year": "2028", "amount": 42.8 },
+      { "year": "2029", "amount": 91.5 }
+    ],
+    "cashFlowSource": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026075734/sb-20260930.htm",
+    "offeringSource": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000045/f090926sb6k.htm",
+    "intendedUseSource": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000044/f090826sb6k.htm"
+  },
   "fleetPeriods": [
     { "quarter": "Q1 2022", "vessels": 40, "vesselsNet": 888.392, "averageAge": 10.48, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786122000031/f52622sb6k.htm" },
     { "quarter": "Q2 2022", "vessels": 42, "vesselsNet": 941.591, "averageAge": 10.47, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786122000041/f72822sb6k.htm" },
@@ -21,6 +87,24 @@
     { "quarter": "Q1 2026", "vessels": 45, "vesselsNet": 1061.113, "averageAge": 10.63, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000033/f061826sb6k.htm" },
     { "quarter": "Q2 2026", "vessels": 46, "vesselsNet": 1106.619, "averageAge": 10.34, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000037/f072926sb6k.htm" },
     { "quarter": "Q3 2026", "vessels": 45, "vesselsNet": 1134.408, "averageAge": 9.97, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm" }
+  ],
+  "financialPeriods": [
+    {"quarter": "Q4 2022", "totalAssets": 1245.918, "cashDepositsRestricted": 123.277, "vesselAdvances": 76.28, "totalDebt": 414.362, "shareholdersEquity": 771.916, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786123000006/f21523sb6k.htm"},
+    {"quarter": "Q1 2023", "totalAssets": 1240.345, "cashDepositsRestricted": 98.719, "vesselAdvances": 77.157, "totalDebt": 416.074, "shareholdersEquity": 771.057, "operatingCashFlow": 32.7, "investingCashFlow": -44.0, "financingCashFlow": -15.3, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786123000023/f51123sb6k.htm"},
+    {"quarter": "Q2 2023", "totalAssets": 1254.435, "cashDepositsRestricted": 88.486, "vesselAdvances": 78.531, "totalDebt": 445.707, "shareholdersEquity": 764.995, "operatingCashFlow": 28.6, "investingCashFlow": -26.7, "financingCashFlow": 1.0, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786123000035/f72723sb6k.htm"},
+    {"quarter": "Q3 2023", "totalAssets": 1254.728, "cashDepositsRestricted": 83.311, "vesselAdvances": 74.728, "totalDebt": 440.669, "shareholdersEquity": 772.443, "operatingCashFlow": 21.9, "investingCashFlow": -14.8, "financingCashFlow": -9.6, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786123000051/f110823sb6k.htm"},
+    {"quarter": "Q4 2023", "totalAssets": 1339.816, "cashDepositsRestricted": 98.792, "vesselAdvances": 89.703, "totalDebt": 507.172, "shareholdersEquity": 792.511, "operatingCashFlow": 39.0, "investingCashFlow": -66.2, "financingCashFlow": 53.0, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786124000007/f21324sb6k.htm"},
+    {"quarter": "Q1 2024", "totalAssets": 1351.1, "cashDepositsRestricted": 87.08, "vesselAdvances": 83.21, "totalDebt": 525.264, "shareholdersEquity": 788.583, "operatingCashFlow": 35.9, "investingCashFlow": -30.6, "financingCashFlow": -9.8, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786124000022/f42924sb6k.htm"},
+    {"quarter": "Q2 2024", "totalAssets": 1337.874, "cashDepositsRestricted": 81.556, "vesselAdvances": 113.081, "totalDebt": 491.148, "shareholdersEquity": 807.54, "operatingCashFlow": 40.3, "investingCashFlow": -4.2, "financingCashFlow": -42.9, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786124000039/f73024sb6k.htm"},
+    {"quarter": "Q3 2024", "totalAssets": 1347.991, "cashDepositsRestricted": 92.567, "vesselAdvances": 96.695, "totalDebt": 489.774, "shareholdersEquity": 825.362, "operatingCashFlow": 24.8, "investingCashFlow": 7.2, "financingCashFlow": -13.8, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786124000051/f111424sb6k.htm"},
+    {"quarter": "Q4 2024", "totalAssets": 1403.096, "cashDepositsRestricted": 135.897, "vesselAdvances": 85.204, "totalDebt": 536.641, "shareholdersEquity": 831.618, "operatingCashFlow": 29.5, "investingCashFlow": -44.1, "financingCashFlow": 40.6, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786125000027/f52025sb6k.htm", "cashFlowSource": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026014408/sb-20251231.htm"},
+    {"quarter": "Q1 2025", "totalAssets": 1381.338, "cashDepositsRestricted": 127.689, "vesselAdvances": 89.619, "totalDebt": 519.72, "shareholdersEquity": 826.812, "operatingCashFlow": 29.9, "investingCashFlow": -44.2, "financingCashFlow": -34.1, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786125000027/f52025sb6k.htm"},
+    {"quarter": "Q2 2025", "totalAssets": 1409.251, "cashDepositsRestricted": 125.303, "vesselAdvances": 78.087, "totalDebt": 552.586, "shareholdersEquity": 815.576, "operatingCashFlow": 19.125, "investingCashFlow": 20.233, "financingCashFlow": 9.833, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786125000041/f73025sb6k.htm"},
+    {"quarter": "Q3 2025", "totalAssets": 1372.612, "cashDepositsRestricted": 123.921, "vesselAdvances": 77.613, "totalDebt": 516.276, "shareholdersEquity": 826.281, "operatingCashFlow": 20.106, "investingCashFlow": 37.84, "financingCashFlow": -43.816, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786125000062/f112625sb6k.htm"},
+    {"quarter": "Q4 2025", "totalAssets": 1403.182, "cashDepositsRestricted": 162.823, "vesselAdvances": 87.299, "totalDebt": 540.143, "shareholdersEquity": 830.707, "operatingCashFlow": 33.161, "investingCashFlow": -4.173, "financingCashFlow": 15.712, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm", "cashFlowSource": "https://www.sec.gov/Archives/edgar/data/1434754/000162828026014408/sb-20251231.htm"},
+    {"quarter": "Q1 2026", "totalAssets": 1420.405, "cashDepositsRestricted": 181.15, "vesselAdvances": 100.04, "totalDebt": 543.998, "shareholdersEquity": 843.192, "operatingCashFlow": 35.2, "investingCashFlow": -98.8, "financingCashFlow": -4.2, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000033/f061826sb6k.htm"},
+    {"quarter": "Q2 2026", "totalAssets": 1429.161, "cashDepositsRestricted": 142.912, "vesselAdvances": 101.202, "totalDebt": 511.448, "shareholdersEquity": 870.276, "operatingCashFlow": 42.683, "investingCashFlow": -39.737, "financingCashFlow": -34.269, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000037/f072926sb6k.htm"},
+    {"quarter": "Q3 2026", "totalAssets": 1595.854, "cashDepositsRestricted": 318.886, "vesselAdvances": 90.986, "totalDebt": 559.234, "shareholdersEquity": 987.23, "operatingCashFlow": 58.313, "investingCashFlow": -28.077, "financingCashFlow": 123.657, "source": "https://www.sec.gov/Archives/edgar/data/1434754/000131786126000056/f111326sb6k.htm"}
   ],
   "periods": [
     { "quarter": "Q1 2022", "revenue": 81.102, "tce": 21352, "dailyVesselOpex": 5722, "dailyVesselOpexExDryDock": 4923, "dailyGna": 1520, "availableDays": 3438, "vesselOpex": 20.366, "gna": 5.411 },

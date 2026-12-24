@@ -1,0 +1,2891 @@
+{
+  "company": "NVIDIA CORP",
+  "ticker": "NVDA",
+  "cik": "1045810",
+  "fiscalYearEndMonth": 1,
+  "asOf": "2026-12-09",
+  "units": "Each row has its own unit; monetary statement values follow the filing's displayed scale",
+  "notes": [
+    "Only the latest 4 fiscal quarters are included. The script reads one additional older filing when needed to derive standalone values.",
+    "Quarterly cash-flow statements are fiscal year-to-date; standalone Q2–Q4 values are differences from the preceding cumulative statement.",
+    "Standalone Q4 income statement values are annual less nine-month values. Per-share and share-count rows are omitted from derived quarters because they are not additive.",
+    "Summary values are selected SEC XBRL concepts; null means no matching row was found. Detailed statement rows and source links are retained below."
+  ],
+  "periods": [
+    {
+      "period": "FY2026 Q4",
+      "fiscalYear": 2026,
+      "fiscalQuarter": 4,
+      "periodEnd": "2026-01-25",
+      "filingDate": "2026-02-25",
+      "form": "10-K",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+      "statementSources": {
+        "incomeStatement": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm",
+        "balanceSheet": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R5.htm",
+        "cashFlowReported": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R9.htm"
+      },
+      "incomeStatement": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 68127,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 17034,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 51093,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 5512,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 1282,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 6794,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 44299,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InvestmentIncomeInterest",
+          "label": "Interest income",
+          "value": 568,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InterestExpenseNonoperating",
+          "label": "Interest expense",
+          "value": -73,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNonoperatingIncomeExpense",
+          "label": "Other income, net",
+          "value": 5604,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Total other income, net",
+          "value": 6099,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 50398,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 7438,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 42960,
+          "unit": "USD millions"
+        }
+      ],
+      "balanceSheet": [
+        {
+          "key": "us-gaap_CashAndCashEquivalentsAtCarryingValue",
+          "label": "Cash and cash equivalents",
+          "value": 10605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsReceivableNetCurrent",
+          "label": "Accounts receivable, net",
+          "value": 38466,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InventoryNet",
+          "label": "Inventories",
+          "value": 21403,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PrepaidExpenseAndOtherAssetsCurrent",
+          "label": "Prepaid expenses and other current assets",
+          "value": 3180,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AssetsCurrent",
+          "label": "Total current assets",
+          "value": 125605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PropertyPlantAndEquipmentNet",
+          "label": "Property and equipment, net",
+          "value": 10383,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseRightOfUseAsset",
+          "label": "Operating lease assets",
+          "value": 2867,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Goodwill",
+          "label": "Goodwill",
+          "value": 20832,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IntangibleAssetsNetExcludingGoodwill",
+          "label": "Intangible assets, net",
+          "value": 3306,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxAssetsNet",
+          "label": "Deferred income tax assets",
+          "value": 13258,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EquitySecuritiesFVNINoncurrent",
+          "label": "Non-marketable equity securities",
+          "value": 22251,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherAssetsNoncurrent",
+          "label": "Other assets",
+          "value": 8301,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Assets",
+          "label": "Total assets",
+          "value": 206803,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsPayableCurrent",
+          "label": "Accounts payable",
+          "value": 9812,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccruedLiabilitiesCurrent",
+          "label": "Accrued and other current liabilities",
+          "value": 21352,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtCurrent",
+          "label": "Short-term debt",
+          "value": 999,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesCurrent",
+          "label": "Total current liabilities",
+          "value": 32163,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LongTermDebtNoncurrent",
+          "label": "Long-term debt",
+          "value": 7469,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseLiabilityNoncurrent",
+          "label": "Long-term operating lease liabilities",
+          "value": 2572,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherLiabilitiesNoncurrent",
+          "label": "Other long-term liabilities",
+          "value": 7306,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Liabilities",
+          "label": "Total liabilities",
+          "value": 49510,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CommitmentsAndContingencies",
+          "label": "Commitments and contingencies - see Note 12",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PreferredStockValueOutstanding",
+          "label": "Preferred stock, $0.001 par value; 2 shares authorized; none issued",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CommonStockValue",
+          "label": "Common stock, $0.001 par value; 80,000 shares authorized; 24,304 shares issued and outstanding as of January 25, 2026; 24,477 shares issued and outstanding as of January 26, 2025",
+          "value": 24,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AdditionalPaidInCapital",
+          "label": "Additional paid-in capital",
+          "value": 10118,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+          "label": "Accumulated other comprehensive income",
+          "value": 178,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RetainedEarningsAccumulatedDeficit",
+          "label": "Retained earnings",
+          "value": 146973,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_StockholdersEquity",
+          "label": "Total shareholders' equity",
+          "value": 157293,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesAndStockholdersEquity",
+          "label": "Total liabilities and shareholders' equity",
+          "value": 206803,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowReported": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 120067,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 6386,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 2843,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "Gains on non-marketable equity securities and publicly-held equity securities, net",
+          "value": -8918,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": -1424,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": -287,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -15399,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -11324,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": 577,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 3096,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 5257,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 1844,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 102718,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
+          "label": "Proceeds from sales of marketable securities",
+          "value": 15157,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
+          "label": "Proceeds from maturities of marketable securities",
+          "value": 11226,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleOfEquitySecuritiesFvNi",
+          "label": "Proceeds from sales of non-marketable equity securities",
+          "value": 84,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+          "label": "Purchases of marketable securities",
+          "value": -40616,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireEquitySecuritiesFvNi",
+          "label": "Purchases of non-marketable equity securities",
+          "value": -17502,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessTwoNetOfCashAcquired",
+          "label": "Groq, Inc.",
+          "value": -13000,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -6042,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired",
+          "value": -1535,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForProceedsFromOtherInvestingActivities",
+          "label": "Other",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -52228,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 644,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -40086,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -7948,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -974,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RepaymentsOfDebt",
+          "label": "Repayment of debt",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": -9,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -48474,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 2016,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "label": "Cash and cash equivalents at beginning of period",
+          "value": 8589,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents__2",
+          "label": "Cash and cash equivalents at end of period",
+          "value": 10605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxesPaidNet",
+          "label": "Cash paid for income taxes, net",
+          "value": 20288,
+          "unit": "USD millions"
+        }
+      ],
+      "derivationSources": {
+        "cashFlow": [
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R9.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/R7.htm"
+        ],
+        "incomeStatement": [
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/R3.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000230/R2.htm"
+        ]
+      },
+      "cashFlow": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 42960,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 1633,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 812,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "Gains on non-marketable equity securities and publicly-held equity securities, net",
+          "value": -5492,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": 611,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": -11,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -5074,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -1621,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -280,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 1064,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 1053,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 533,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 36188,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
+          "label": "Proceeds from sales of marketable securities",
+          "value": 14670,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
+          "label": "Proceeds from maturities of marketable securities",
+          "value": 2246,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleOfEquitySecuritiesFvNi",
+          "label": "Proceeds from sales of non-marketable equity securities",
+          "value": 12,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+          "label": "Purchases of marketable securities",
+          "value": -20540,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireEquitySecuritiesFvNi",
+          "label": "Purchases of non-marketable equity securities",
+          "value": -12800,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -1284,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired",
+          "value": -165,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForProceedsFromOtherInvestingActivities",
+          "label": "Other",
+          "value": 276,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -30861,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 1,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -3815,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -2139,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -242,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RepaymentsOfDebt",
+          "label": "Repayment of debt",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": 267,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -6208,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": -881,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxesPaidNet",
+          "label": "Cash paid for income taxes, net",
+          "value": 6979,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowBasis": "standalone quarter, derived from year-to-date statements",
+      "incomeStatementAnnual": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 215938,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 62475,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 153463,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 18497,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 4579,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 23076,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 130387,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InvestmentIncomeInterest",
+          "label": "Interest income",
+          "value": 2300,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InterestExpenseNonoperating",
+          "label": "Interest expense",
+          "value": -259,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNonoperatingIncomeExpense",
+          "label": "Other income, net",
+          "value": 9022,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Total other income, net",
+          "value": 11063,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 141450,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 21383,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 120067,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareBasic",
+          "label": "Basic (in USD per share)",
+          "value": 4.93,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareDiluted",
+          "label": "Diluted (in USD per share)",
+          "value": 4.9,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfSharesOutstandingBasic",
+          "label": "Basic (in shares)",
+          "value": 24359,
+          "unit": "shares millions"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+          "label": "Diluted (in shares)",
+          "value": 24514,
+          "unit": "shares millions"
+        }
+      ],
+      "incomeStatementBasis": "standalone Q4, derived from annual less nine-month statement",
+      "summary": {
+        "revenue": 68127,
+        "grossProfit": 51093,
+        "netIncome": 42960,
+        "operatingCashFlow": 36188,
+        "assets": 206803,
+        "cashAndEquivalents": 10605
+      }
+    },
+    {
+      "period": "FY2027 Q1",
+      "fiscalYear": 2027,
+      "fiscalQuarter": 1,
+      "periodEnd": "2026-04-26",
+      "filingDate": "2026-05-20",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+      "statementSources": {
+        "incomeStatement": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/R2.htm",
+        "balanceSheet": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/R4.htm",
+        "cashFlowReported": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/R7.htm"
+      },
+      "incomeStatement": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 81615,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 20458,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 61157,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 6321,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 1300,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 7621,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 53536,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InvestmentIncomeInterest",
+          "label": "Interest income",
+          "value": 540,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InterestExpenseNonoperating",
+          "label": "Interest expense",
+          "value": -102,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNonoperatingIncomeExpense",
+          "label": "Other income (expense), net",
+          "value": 15929,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Total other income, net",
+          "value": 16367,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 69903,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 11582,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 58321,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareBasic",
+          "label": "Basic (in dollars per share)",
+          "value": 2.4,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareDiluted",
+          "label": "Diluted (in dollars per share)",
+          "value": 2.39,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfSharesOutstandingBasic",
+          "label": "Basic (in shares)",
+          "value": 24286,
+          "unit": "shares millions"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+          "label": "Diluted (in shares)",
+          "value": 24391,
+          "unit": "shares millions"
+        }
+      ],
+      "balanceSheet": [
+        {
+          "key": "us-gaap_CashAndCashEquivalentsAtCarryingValue",
+          "label": "Cash and cash equivalents",
+          "value": 13237,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtSecuritiesCurrent",
+          "label": "Marketable debt securities",
+          "value": 37098,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EquitySecuritiesFvNi",
+          "label": "Marketable equity securities",
+          "value": 30237,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsReceivableNetCurrent",
+          "label": "Accounts receivable, net",
+          "value": 40710,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InventoryNet",
+          "label": "Inventories",
+          "value": 25797,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PrepaidExpenseAndOtherAssetsCurrent",
+          "label": "Prepaid expenses and other current assets",
+          "value": 3916,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AssetsCurrent",
+          "label": "Total current assets",
+          "value": 150995,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PropertyPlantAndEquipmentNet",
+          "label": "Property and equipment, net",
+          "value": 12403,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseRightOfUseAsset",
+          "label": "Operating lease assets",
+          "value": 4258,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Goodwill",
+          "label": "Goodwill",
+          "value": 20894,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IntangibleAssetsNetExcludingGoodwill",
+          "label": "Intangible assets, net",
+          "value": 3120,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxAssetsNet",
+          "label": "Deferred income tax assets",
+          "value": 11707,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherAssetsNoncurrent",
+          "label": "Other assets",
+          "value": 12733,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Assets",
+          "label": "Total assets",
+          "value": 259474,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsPayableCurrent",
+          "label": "Accounts payable",
+          "value": 13097,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccruedLiabilitiesCurrent",
+          "label": "Accrued and other current liabilities",
+          "value": 29787,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtCurrent",
+          "label": "Short-term debt",
+          "value": 1000,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesCurrent",
+          "label": "Total current liabilities",
+          "value": 43884,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LongTermDebtNoncurrent",
+          "label": "Long-term debt",
+          "value": 7470,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseLiabilityNoncurrent",
+          "label": "Long-term operating lease liabilities",
+          "value": 3878,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherLiabilitiesNoncurrent",
+          "label": "Other long-term liabilities",
+          "value": 8768,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Liabilities",
+          "label": "Total liabilities",
+          "value": 64000,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PreferredStockValueOutstanding",
+          "label": "Preferred stock",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CommonStockValue",
+          "label": "Common stock",
+          "value": 24,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AdditionalPaidInCapital",
+          "label": "Additional paid-in capital",
+          "value": 10275,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+          "label": "Accumulated other comprehensive income",
+          "value": 137,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RetainedEarningsAccumulatedDeficit",
+          "label": "Retained earnings",
+          "value": 185038,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_StockholdersEquity",
+          "label": "Total shareholders’ equity",
+          "value": 195474,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesAndStockholdersEquity",
+          "label": "Total liabilities and shareholders’ equity",
+          "value": 259474,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowReported": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 58321,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 1928,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": 1584,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 997,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "(Gains) losses from equity securities, net",
+          "value": -15936,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": -94,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -2243,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -4420,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -983,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 2210,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 7763,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 1217,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 50344,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
+          "label": "Proceeds from maturities of marketable debt securities",
+          "value": 1946,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
+          "label": "Proceeds from sales of marketable debt securities",
+          "value": 25,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -1757,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired",
+          "value": -87,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -26429,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 515,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -19312,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -2129,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -243,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": -81,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -21283,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 2632,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "label": "Cash and cash equivalents at beginning of period",
+          "value": 10605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents__2",
+          "label": "Cash and cash equivalents at end of period",
+          "value": 13237,
+          "unit": "USD millions"
+        }
+      ],
+      "derivationSources": {},
+      "cashFlow": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 58321,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 1928,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": 1584,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 997,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "(Gains) losses from equity securities, net",
+          "value": -15936,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": -94,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -2243,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -4420,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -983,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 2210,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 7763,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 1217,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 50344,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromMaturitiesPrepaymentsAndCallsOfAvailableForSaleSecurities",
+          "label": "Proceeds from maturities of marketable debt securities",
+          "value": 1946,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleOfAvailableForSaleSecuritiesDebt",
+          "label": "Proceeds from sales of marketable debt securities",
+          "value": 25,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -1757,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired",
+          "value": -87,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -26429,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 515,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -19312,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -2129,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -243,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": -81,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -21283,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 2632,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "label": "Cash and cash equivalents at beginning of period",
+          "value": 10605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents__2",
+          "label": "Cash and cash equivalents at end of period",
+          "value": 13237,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowBasis": "standalone quarter, as reported",
+      "incomeStatementBasis": "standalone quarter, as reported",
+      "summary": {
+        "revenue": 81615,
+        "grossProfit": 61157,
+        "netIncome": 58321,
+        "operatingCashFlow": 50344,
+        "assets": 259474,
+        "cashAndEquivalents": 13237
+      }
+    },
+    {
+      "period": "FY2027 Q2",
+      "fiscalYear": 2027,
+      "fiscalQuarter": 2,
+      "periodEnd": "2026-07-26",
+      "filingDate": "2026-08-26",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "statementSources": {
+        "incomeStatement": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/R2.htm",
+        "balanceSheet": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/R4.htm",
+        "cashFlowReported": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/R7.htm"
+      },
+      "incomeStatement": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 96221,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 24079,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 72142,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 7054,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 1354,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 8408,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 63734,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Other income, net",
+          "value": 7773,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 71507,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 11819,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 59688,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareBasic",
+          "label": "Basic (in dollars per share)",
+          "value": 2.47,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareDiluted",
+          "label": "Diluted (in dollars per share)",
+          "value": 2.46,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfSharesOutstandingBasic",
+          "label": "Basic (in shares)",
+          "value": 24190,
+          "unit": "shares millions"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+          "label": "Diluted (in shares)",
+          "value": 24285,
+          "unit": "shares millions"
+        }
+      ],
+      "incomeStatementYtd": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 177837,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 44538,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 133299,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 13375,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 2654,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 16029,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 117270,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Other income, net",
+          "value": 24140,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 141410,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 23400,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 118010,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareBasic",
+          "label": "Basic (in dollars per share)",
+          "value": 4.87,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareDiluted",
+          "label": "Diluted (in dollars per share)",
+          "value": 4.85,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfSharesOutstandingBasic",
+          "label": "Basic (in shares)",
+          "value": 24238,
+          "unit": "shares millions"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+          "label": "Diluted (in shares)",
+          "value": 24338,
+          "unit": "shares millions"
+        }
+      ],
+      "balanceSheet": [
+        {
+          "key": "us-gaap_CashAndCashEquivalentsAtCarryingValue",
+          "label": "Cash and cash equivalents",
+          "value": 22443,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtSecuritiesCurrent",
+          "label": "Marketable debt securities",
+          "value": 34143,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EquitySecuritiesFvNi",
+          "label": "Marketable equity securities",
+          "value": 42783,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsReceivableNetCurrent",
+          "label": "Accounts receivable, net",
+          "value": 63059,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InventoryNet",
+          "label": "Inventories",
+          "value": 31575,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PrepaidExpenseAndOtherAssetsCurrent",
+          "label": "Prepaid expenses and other current assets",
+          "value": 3409,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AssetsCurrent",
+          "label": "Total current assets",
+          "value": 197412,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PropertyPlantAndEquipmentNet",
+          "label": "Property and equipment, net",
+          "value": 14285,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseRightOfUseAsset",
+          "label": "Operating lease assets",
+          "value": 5390,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Goodwill",
+          "label": "Goodwill",
+          "value": 21125,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IntangibleAssetsNetExcludingGoodwill",
+          "label": "Intangible assets, net",
+          "value": 2998,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxAssetsNet",
+          "label": "Deferred income tax assets",
+          "value": 12159,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherAssetsNoncurrent",
+          "label": "Other assets",
+          "value": 15746,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Assets",
+          "label": "Total assets",
+          "value": 320272,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsPayableCurrent",
+          "label": "Accounts payable",
+          "value": 15059,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccruedLiabilitiesCurrent",
+          "label": "Accrued and other current liabilities",
+          "value": 26960,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtCurrent",
+          "label": "Short-term debt",
+          "value": 1000,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesCurrent",
+          "label": "Total current liabilities",
+          "value": 43019,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LongTermDebtNoncurrent",
+          "label": "Long-term debt",
+          "value": 32366,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseLiabilityNoncurrent",
+          "label": "Long-term operating lease liabilities",
+          "value": 4985,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherLiabilitiesNoncurrent",
+          "label": "Other long-term liabilities",
+          "value": 10918,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Liabilities",
+          "label": "Total liabilities",
+          "value": 91288,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PreferredStockValueOutstanding",
+          "label": "Preferred stock",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CommonStockValue",
+          "label": "Common stock",
+          "value": 24,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AdditionalPaidInCapital",
+          "label": "Additional paid-in capital",
+          "value": 9828,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+          "label": "Accumulated other comprehensive income (loss)",
+          "value": -25,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RetainedEarningsAccumulatedDeficit",
+          "label": "Retained earnings",
+          "value": 219157,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_StockholdersEquity",
+          "label": "Total shareholders’ equity",
+          "value": 228984,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesAndStockholdersEquity",
+          "label": "Total liabilities and shareholders’ equity",
+          "value": 320272,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowReported": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 118010,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 3954,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 2124,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": 982,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "Gains from equity securities, net",
+          "value": -23707,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": 222,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -24590,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -10204,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -6480,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 4125,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 8015,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 1970,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 74421,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleAndMaturityOfAvailableForSaleSecurities",
+          "label": "Proceeds from sales and maturities of debt securities",
+          "value": 26563,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+          "label": "Purchases of debt securities",
+          "value": -21777,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -4434,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired",
+          "value": -298,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForProceedsFromOtherInvestingActivities",
+          "label": "Other",
+          "value": -15,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -35124,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromDebtNetOfIssuanceCosts",
+          "label": "Proceeds related to issuance of debt, net of costs",
+          "value": 24896,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 515,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -39044,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -6290,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -4531,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": 31,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -27459,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 11838,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "label": "Cash and cash equivalents at beginning of period",
+          "value": 10605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents__2",
+          "label": "Cash and cash equivalents at end of period",
+          "value": 22443,
+          "unit": "USD millions"
+        }
+      ],
+      "derivationSources": {
+        "cashFlow": [
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/R7.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/R7.htm"
+        ]
+      },
+      "cashFlow": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 59689,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 2026,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 1127,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": -602,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "Gains from equity securities, net",
+          "value": -7771,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": 316,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -22347,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -5784,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -5497,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 1915,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 252,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 753,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 24077,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -2677,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired",
+          "value": -211,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -8695,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -19732,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -6047,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -2402,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": 112,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -6176,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 9206,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowBasis": "standalone quarter, derived from year-to-date statements",
+      "incomeStatementBasis": "standalone quarter, as reported",
+      "summary": {
+        "revenue": 96221,
+        "grossProfit": 72142,
+        "netIncome": 59688,
+        "operatingCashFlow": 24077,
+        "assets": 320272,
+        "cashAndEquivalents": 22443
+      }
+    },
+    {
+      "period": "FY2027 Q3",
+      "fiscalYear": 2027,
+      "fiscalQuarter": 3,
+      "periodEnd": "2026-10-25",
+      "filingDate": "2026-12-09",
+      "form": "10-Q",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "statementSources": {
+        "incomeStatement": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R2.htm",
+        "balanceSheet": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R4.htm",
+        "cashFlowReported": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R7.htm"
+      },
+      "incomeStatement": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 115844,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 29168,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 86676,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 7454,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 1702,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 9156,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 77520,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Other income, net",
+          "value": 1497,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 79017,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 13730,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 65287,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareBasic",
+          "label": "Basic (in dollars per share)",
+          "value": 2.71,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareDiluted",
+          "label": "Diluted (in dollars per share)",
+          "value": 2.7,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfSharesOutstandingBasic",
+          "label": "Basic (in shares)",
+          "value": 24106,
+          "unit": "shares millions"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+          "label": "Diluted (in shares)",
+          "value": 24186,
+          "unit": "shares millions"
+        }
+      ],
+      "incomeStatementYtd": [
+        {
+          "key": "us-gaap_Revenues",
+          "label": "Revenue",
+          "value": 293681,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CostOfRevenue",
+          "label": "Cost of revenue",
+          "value": 73705,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GrossProfit",
+          "label": "Gross profit",
+          "value": 219976,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ResearchAndDevelopmentExpense",
+          "label": "Research and development",
+          "value": 20829,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_SellingGeneralAndAdministrativeExpense",
+          "label": "Sales, general and administrative",
+          "value": 4356,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingExpenses",
+          "label": "Total operating expenses",
+          "value": 25185,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingIncomeLoss",
+          "label": "Operating income",
+          "value": 194791,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NonoperatingIncomeExpense",
+          "label": "Other income, net",
+          "value": 25636,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+          "label": "Income before income tax",
+          "value": 220427,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncomeTaxExpenseBenefit",
+          "label": "Income tax expense",
+          "value": 37130,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 183297,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareBasic",
+          "label": "Basic (in dollars per share)",
+          "value": 7.58,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_EarningsPerShareDiluted",
+          "label": "Diluted (in dollars per share)",
+          "value": 7.55,
+          "unit": "USD per share"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfSharesOutstandingBasic",
+          "label": "Basic (in shares)",
+          "value": 24194,
+          "unit": "shares millions"
+        },
+        {
+          "key": "us-gaap_WeightedAverageNumberOfDilutedSharesOutstanding",
+          "label": "Diluted (in shares)",
+          "value": 24287,
+          "unit": "shares millions"
+        }
+      ],
+      "balanceSheet": [
+        {
+          "key": "us-gaap_CashAndCashEquivalentsAtCarryingValue",
+          "label": "Cash and cash equivalents",
+          "value": 29089,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtSecuritiesCurrent",
+          "label": "Marketable debt securities",
+          "value": 24423,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_EquitySecuritiesFvNi",
+          "label": "Marketable equity securities",
+          "value": 44219,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsReceivableNetCurrent",
+          "label": "Accounts receivable, net",
+          "value": 81033,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_InventoryNet",
+          "label": "Inventories",
+          "value": 39724,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PrepaidExpenseAndOtherAssetsCurrent",
+          "label": "Prepaid expenses and other current assets",
+          "value": 3506,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AssetsCurrent",
+          "label": "Total current assets",
+          "value": 221994,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PropertyPlantAndEquipmentNet",
+          "label": "Property and equipment, net",
+          "value": 19227,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseRightOfUseAsset",
+          "label": "Operating lease assets",
+          "value": 6383,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Goodwill",
+          "label": "Goodwill",
+          "value": 26451,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IntangibleAssetsNetExcludingGoodwill",
+          "label": "Intangible assets, net",
+          "value": 4056,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxAssetsNet",
+          "label": "Deferred income tax assets",
+          "value": 11383,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherAssetsNoncurrent",
+          "label": "Other assets",
+          "value": 17166,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Assets",
+          "label": "Total assets",
+          "value": 372188,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccountsPayableCurrent",
+          "label": "Accounts payable",
+          "value": 21074,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccruedLiabilitiesCurrent",
+          "label": "Accrued and other current liabilities",
+          "value": 33287,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DebtCurrent",
+          "label": "Short-term debt",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesCurrent",
+          "label": "Total current liabilities",
+          "value": 54361,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LongTermDebtNoncurrent",
+          "label": "Long-term debt",
+          "value": 32371,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OperatingLeaseLiabilityNoncurrent",
+          "label": "Long-term operating lease liabilities",
+          "value": 5777,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherLiabilitiesNoncurrent",
+          "label": "Other long-term liabilities",
+          "value": 13013,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_Liabilities",
+          "label": "Total liabilities",
+          "value": 105522,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PreferredStockValueOutstanding",
+          "label": "Preferred stock",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CommonStockValue",
+          "label": "Common stock",
+          "value": 24,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AdditionalPaidInCapital",
+          "label": "Additional paid-in capital",
+          "value": 10307,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+          "label": "Accumulated other comprehensive income (loss)",
+          "value": -59,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RetainedEarningsAccumulatedDeficit",
+          "label": "Retained earnings",
+          "value": 256394,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_StockholdersEquity",
+          "label": "Total shareholders’ equity",
+          "value": 266666,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_LiabilitiesAndStockholdersEquity",
+          "label": "Total liabilities and shareholders’ equity",
+          "value": 372188,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowReported": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 183297,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 6042,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 3378,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": 1658,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_UnrealizedGainLossOnDerivatives",
+          "label": "Losses from derivatives, net",
+          "value": 829,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "Gains from equity securities, net",
+          "value": -25474,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": -298,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -42642,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -18352,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -7846,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 8550,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 9666,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 3867,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 122675,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleAndMaturityOfAvailableForSaleSecurities",
+          "label": "Proceeds from sales and maturities of debt securities",
+          "value": 47821,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+          "label": "Purchases of debt securities",
+          "value": -33191,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -8856,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired and other",
+          "value": -3031,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -45864,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromDebtNetOfIssuanceCosts",
+          "label": "Proceeds related to issuance of debt, net of costs",
+          "value": 24896,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 795,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -61166,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -12316,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -6238,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_RepaymentsOfDebt",
+          "label": "Repayment of debt",
+          "value": -1000,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": -207,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -58327,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 18484,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+          "label": "Cash and cash equivalents at beginning of period",
+          "value": 10605,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents__2",
+          "label": "Cash and cash equivalents at end of period",
+          "value": 29089,
+          "unit": "USD millions"
+        }
+      ],
+      "derivationSources": {
+        "cashFlow": [
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/R7.htm",
+          "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/R7.htm"
+        ]
+      },
+      "cashFlow": [
+        {
+          "key": "us-gaap_NetIncomeLoss",
+          "label": "Net income",
+          "value": 65287,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ShareBasedCompensation",
+          "label": "Stock-based compensation expense",
+          "value": 2088,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DepreciationDepletionAndAmortization",
+          "label": "Depreciation and amortization",
+          "value": 1254,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_DeferredIncomeTaxExpenseBenefit",
+          "label": "Deferred income taxes",
+          "value": 676,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_GainLossOnInvestments",
+          "label": "Gains from equity securities, net",
+          "value": -1767,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_OtherNoncashIncomeExpense",
+          "label": "Other",
+          "value": -520,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsReceivable",
+          "label": "Accounts receivable",
+          "value": -18052,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInInventories",
+          "label": "Inventories",
+          "value": -8148,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets",
+          "label": "Prepaid expenses and other assets",
+          "value": -1366,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccountsPayable",
+          "label": "Accounts payable",
+          "value": 4425,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInAccruedLiabilitiesAndOtherOperatingLiabilities",
+          "label": "Accrued and other current liabilities",
+          "value": 1651,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_IncreaseDecreaseInOtherNoncurrentLiabilities",
+          "label": "Other long-term liabilities",
+          "value": 1897,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInOperatingActivities",
+          "label": "Net cash provided by operating activities",
+          "value": 48254,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromSaleAndMaturityOfAvailableForSaleSecurities",
+          "label": "Proceeds from sales and maturities of debt securities",
+          "value": 21258,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireAvailableForSaleSecuritiesDebt",
+          "label": "Purchases of debt securities",
+          "value": -11414,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireProductiveAssets",
+          "label": "Purchases related to property and equipment and intangible assets",
+          "value": -4422,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsToAcquireBusinessesNetOfCashAcquired",
+          "label": "Acquisitions, net of cash acquired and other",
+          "value": -2733,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInInvestingActivities",
+          "label": "Net cash used in investing activities",
+          "value": -10740,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromDebtNetOfIssuanceCosts",
+          "label": "Proceeds related to issuance of debt, net of costs",
+          "value": 0,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromStockPlans",
+          "label": "Proceeds related to employee stock plans",
+          "value": 280,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsForRepurchaseOfCommonStock",
+          "label": "Payments related to repurchases of common stock",
+          "value": -22122,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsOfDividends",
+          "label": "Dividends paid",
+          "value": -6026,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_PaymentsRelatedToTaxWithholdingForShareBasedCompensation",
+          "label": "Payments related to employee stock plan taxes",
+          "value": -1707,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_ProceedsFromPaymentsForOtherFinancingActivities",
+          "label": "Other",
+          "value": -238,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_NetCashProvidedByUsedInFinancingActivities",
+          "label": "Net cash used in financing activities",
+          "value": -30868,
+          "unit": "USD millions"
+        },
+        {
+          "key": "us-gaap_CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect",
+          "label": "Change in cash and cash equivalents",
+          "value": 6646,
+          "unit": "USD millions"
+        }
+      ],
+      "cashFlowBasis": "standalone quarter, derived from year-to-date statements",
+      "incomeStatementBasis": "standalone quarter, as reported",
+      "summary": {
+        "revenue": 115844,
+        "grossProfit": 86676,
+        "netIncome": 65287,
+        "operatingCashFlow": 48254,
+        "assets": 372188,
+        "cashAndEquivalents": 29089
+      }
+    }
+  ]
+}
